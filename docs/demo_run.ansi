@@ -1,0 +1,15 @@
+[38;5;17m#####  ####  ###  ####   ###  #### [0m
+[38;5;24m  #   #     #   # #   # #   # #   #[0m
+[38;5;31m  #    ###  #   # #   # #   # #### [0m
+[38;5;38m  #       # #   # #   # #   # #  # [0m
+[38;5;45m##### ####   ###  ####   ###  #   #[0m
+[38;5;45m  Authorization-diff & evidence toolkit - v0.6.5
+[0m
+You confirm being authorized to test this target. Any unauthorized use is illegal.
+[38;5;142m[!] Path brute-forcing sends one HTTP request per wordlist entry; stay within your program's scope.[0m
+[38;5;34m[+] Press Ctrl+C anytime to stop this scan early and keep what's found so far.[0m
+[38;5;34m[+] [1/8] /admin -> 200 (71B)[0m
+[38;5;34m[+] [2/8] /backup -> 200 (59B)[0m
+[1/2] GET http://127.0.0.1:8094/api/users/1 -> SUSPECT
+[2/2] GET http://127.0.0.1:8094/api/invoices/42 -> OK
+[38;5;34m[+] Report written to report.md[0m

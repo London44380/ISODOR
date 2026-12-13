@@ -1,0 +1,8 @@
+admin
+backup
+config
+login
+test
+api
+dashboard
+uploads
